@@ -1,0 +1,17 @@
+{% extends 'books/base.html' %}
+
+{% block title %}{{ object.title }}{% endblock %}
+
+{% block content %}
+    <h2>{{ object.title }}</h2>
+    <p><strong>Author:</strong> {{ object.author }}</p>
+    <p><strong>Year:</strong> {{ object.year }}</p>
+    {% if object.isbn %}
+    <p><strong>ISBN:</strong> {{ object.isbn }}</p>
+    {% endif %}
+    <p><small>Added: {{ object.created|date:"SHORT_DATETIME_FORMAT" }}</small></p>
+
+    <a href="{% url 'book_update' object.pk %}" class="btn btn-warning">Edit</a>
+    <a href="{% url 'book_delete' object.pk %}" class="btn btn-danger">Delete</a>
+    <a href="{% url 'book_list' %}" class="btn btn-secondary">Back to list</a>
+{% endblock %}
