@@ -1,6 +1,7 @@
 # Python + Django CRUD Book Inventory Web Application
 A simple FULL CRUD (Create, Read, Update, Delete) web application built with Python and Django.
 
+
 This project was created to demonstrate:
 - Django class-based generic views
 - Model creation and migrations
